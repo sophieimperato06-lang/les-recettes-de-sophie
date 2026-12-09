@@ -1615,6 +1615,7 @@
       "description": "Fraîche, crémeuse et prête en quelques minutes.",
       "category": "Sauce froide",
       "tags": [
+        "Sauce",
         "Sauce froide",
         "Jour Bas",
         "Rapide",
@@ -6181,6 +6182,7 @@
       "description": "Une sauce fraîche, onctueuse et légèrement relevée, idéale avec poisson, crevettes ou ceviche.",
       "category": "Sauce froide",
       "tags": [
+        "Sauce",
         "Sauce froide",
         "Accompagnement",
         "Jour Bas",
@@ -8552,6 +8554,85 @@
         "nutritionEstimee": true
       },
       "recipePdf": "assets/fiches-pdf/pain-proteine-express-avoine-skyr-graines.pdf"
+    },
+    {
+      "id": "SAUCE-MARINADE-ASIATIQUE",
+      "slug": "sauce-marinade-asiatique",
+      "title": "Sauce marinade",
+      "subtitle": "asiatique",
+      "description": "Une marinade au soja, à l'ail et au sésame pour légumes, tofu, tempeh, poulet ou crevettes.",
+      "category": "Sauce / Marinade",
+      "tags": ["Sauce", "Marinade", "Sauce asiatique", "Marinade asiatique", "Jour Bas", "Jour Modéré", "Jour Haut", "Tofu", "Tempeh", "Courge", "Butternut", "Potimarron", "Poulet", "Crevettes", "Légumes", "Air Fryer", "Wok"],
+      "webImage": "assets/photos-recettes/sauce-marinade-asiatique.png",
+      "imageAlt": "Marinade asiatique au soja, à l'ail et au sésame dans un bol",
+      "servingsLabel": "Environ 130 g",
+      "baseServings": 1,
+      "fixedQuantities": true,
+      "prepTime": "5 min",
+      "cookTime": "Aucune cuisson préalable",
+      "cookingMode": "Sans cuisson préalable",
+      "difficulty": "Très facile",
+      "heroMeta": [
+        {"label": "Rendement", "value": "≈ 130 g", "icon": "assets/pictos/web/picto_portions_officiel.png"},
+        {"label": "Préparation", "value": "5 min", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"},
+        {"label": "Cuisson préalable", "value": "Aucune", "icon": "assets/pictos/web/picto_sauce_officiel.png"},
+        {"label": "Niveau", "value": "Très facile", "icon": "assets/pictos/web/picto_difficulte_facile_officiel.png"}
+      ],
+      "ingredients": [
+        {"quantity": null, "text": "2 c. à café d’huile d’olive (10 g)"},
+        {"quantity": null, "text": "2 c. à soupe de sauce soja light"},
+        {"quantity": null, "text": "1 c. à café de sauce soja dark"},
+        {"quantity": null, "text": "1 c. à soupe de sauce huître"},
+        {"quantity": null, "text": "1 c. à soupe de vinaigre de riz"},
+        {"quantity": null, "text": "1 c. à café de miel"},
+        {"quantity": null, "text": "1 gousse d’ail râpée"},
+        {"quantity": null, "text": "1 c. à café de gingembre frais râpé, facultatif"},
+        {"quantity": null, "text": "Piment, selon le goût, facultatif"},
+        {"quantity": null, "text": "3 c. à soupe d’eau"},
+        {"quantity": null, "text": "Graines de sésame (environ 5 g)"}
+      ],
+      "preparation": [
+        "Mettre tous les ingrédients dans un bol.",
+        "Bien mélanger jusqu’à obtenir une marinade homogène.",
+        "Ajuster éventuellement le gingembre et le piment selon le goût. La marinade ne nécessite aucune cuisson préalable."
+      ],
+      "sections": {
+        "goal": {"title": "Utilisation", "body": "Particulièrement adaptée aux courges (butternut, potimarron…), au tofu et au tempeh, mais également au poulet, aux crevettes et aux légumes.", "icon": "assets/pictos/web/picto_sauce_officiel.png"},
+        "tip": {"title": "Méthode 1 — Marinade classique", "body": "1. Couper les ingrédients en morceaux réguliers.\n2. Les placer directement dans la marinade et bien mélanger pour les enrober.\n3. Laisser mariner au réfrigérateur avant cuisson.\n4. Cuire au four, à l’Air Fryer ou à la poêle."},
+        "serving": {"title": "Méthode 2 — Cuisson en deux temps", "body": "Recommandée pour la courge, le tofu et le tempeh, afin d’obtenir des morceaux grillés et légèrement caramélisés.\n1. Couper les ingrédients en morceaux réguliers.\n2. Les enrober légèrement d’huile d’olive.\n3. Effectuer une première cuisson au four, à l’Air Fryer ou à la poêle, jusqu’à ce qu’ils soient bien dorés.\n4. Placer les morceaux grillés dans le bol contenant la marinade.\n5. Mélanger délicatement pour bien les enrober.\n6. Remettre à cuire quelques minutes pour faire réduire la sauce et caraméliser légèrement les morceaux.\nSurveiller cette deuxième cuisson afin de ne pas brûler la marinade."},
+        "variant": {"title": "Repère nutritionnel", "body": "Calcul réalisé avec 10 g d’huile d’olive et 5 g de graines de sésame. L’huile supplémentaire utilisée pour une première cuisson n’est pas incluse."},
+        "day": {"title": "Compatibilité des journées", "body": "Jour Bas : compatible.\nJour Modéré : compatible.\nJour Haut : compatible.\nLa sauce contient de la sauce huître : elle n’est pas végétarienne."}
+      },
+      "nutrition": {
+        "title": "Valeurs nutritionnelles estimées",
+        "columns": ["Marinade entière", "Pour 100 g"],
+        "rows": [
+          ["Calories", "180 kcal", "138 kcal"],
+          ["Protéines", "4,5 g", "3,5 g"],
+          ["Glucides", "12 g", "9,2 g"],
+          ["Lipides", "12,5 g", "9,6 g"],
+          ["Fibres", "0,8 g", "0,6 g"]
+        ]
+      },
+      "tagsDetailed": [
+        {"label": "Sauce"},
+        {"label": "Marinade"},
+        {"label": "Jour Bas"},
+        {"label": "Jour Modéré"},
+        {"label": "Jour Haut"}
+      ],
+      "codex": {
+        "identifiant": "sauce_marinade_asiatique",
+        "categories": ["sauce", "marinade"],
+        "joursCompatibles": ["jour_bas", "jour_modere", "jour_haut"],
+        "vegetarien": false,
+        "raisonNonVegetarien": "sauce_huitre",
+        "rendement": "environ_130g",
+        "motsClesRecherche": ["sauce_asiatique", "marinade_asiatique", "tofu", "tempeh", "courge", "butternut", "potimarron", "poulet", "crevettes", "legumes", "air_fryer", "wok"],
+        "macrosRecetteEntiere": "180_kcal,4.5g_proteines,12g_glucides,12.5g_lipides,0.8g_fibres",
+        "macros100g": "138_kcal,3.5g_proteines,9.2g_glucides,9.6g_lipides,0.6g_fibres"
+      },
+      "recipePdf": "assets/fiches-pdf/sauce-marinade-asiatique.pdf"
     }
   ]
 }
