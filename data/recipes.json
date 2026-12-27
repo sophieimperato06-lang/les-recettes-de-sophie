@@ -8705,6 +8705,94 @@
         "macros1BolEstimees": "481_kcal,27.9g_proteines,56.1g_glucides,14.7g_lipides"
       },
       "recipePdf": "assets/fiches-pdf/porridge-choco-banane-express.pdf"
+    },
+    {
+      "id": "JOUES-BOEUF-CONFITES-VIN-ROUGE",
+      "slug": "joues-boeuf-confites-vin-rouge",
+      "title": "Joues de bœuf",
+      "subtitle": "confites au vin rouge, sauce onctueuse",
+      "tileTitle": "Joues de bœuf confites au vin rouge, sauce onctueuse",
+      "description": "Des joues de bœuf ultra-fondantes, confites au vin rouge et aux aromates, à préparer la veille pour les grandes tablées.",
+      "category": "Plat principal • Grandes tablées",
+      "tags": ["Plat", "Plat principal", "Grandes tablées", "Viande", "Bœuf", "À préparer la veille"],
+      "webImage": "assets/photos-recettes/joues-boeuf-confites-vin-rouge.png",
+      "imageAlt": "Visuel illustratif de joues de bœuf confites dans une sauce au vin rouge, avec carottes et lardons",
+      "servingsLabel": "8 à 10 personnes",
+      "baseServings": 8,
+      "fixedQuantities": true,
+      "prepTime": "1 h",
+      "cookTime": "7 h au four + ≈ 10 min de finition",
+      "cookingMode": "Cocotte couverte, four à 130 °C en chaleur tournante",
+      "heroMeta": [
+        {"label": "Rendement", "value": "8 à 10", "icon": "assets/pictos/web/picto_portions_officiel.png"},
+        {"label": "Préparation", "value": "1 h", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"},
+        {"label": "Cuisson", "value": "7 h", "icon": "assets/pictos/web/picto_four_officiel_recadre.png"},
+        {"label": "Temps total", "value": "≈ 8 h 10", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"}
+      ],
+      "ingredients": [
+        {"text": "4 joues de bœuf d’environ 400 g chacune (1,6 kg au total)"},
+        {"text": "3 carottes"},
+        {"text": "4 branches de céleri"},
+        {"text": "2 oignons jaunes"},
+        {"text": "1 tête d’ail"},
+        {"text": "1 tranche de lard fumé"},
+        {"text": "Un peu d’huile"},
+        {"text": "1 noix de beurre"},
+        {"text": "2 cuillères à soupe de concentré de tomate"},
+        {"text": "50 cl de vin rouge"},
+        {"text": "Thym"},
+        {"text": "Romarin"},
+        {"text": "Laurier"},
+        {"text": "1,5 litre de bouillon de bœuf préparé avec 3 cubes"},
+        {"text": "Eau, si nécessaire"},
+        {"text": "Sel"},
+        {"text": "Poivre"},
+        {"text": "1 cuillère à soupe de Maïzena (facultative)"}
+      ],
+      "preparation": [
+        "Préparer la viande et les légumes. Saler les joues de bœuf sur les deux faces et les laisser reposer quelques instants. Éplucher les carottes et les couper en gros morceaux. Laver le céleri et le couper en gros tronçons. Éplucher les oignons et les couper en quatre. Préparer les gousses d’ail et découper la tranche de lard fumé en lardons. Éponger soigneusement les joues de bœuf avec du papier absorbant.",
+        "Saisir les joues. Faire chauffer une cocotte en fonte avec un peu d’huile. Saisir les joues de bœuf sur les deux faces jusqu’à obtenir une belle coloration. Les retirer et les réserver.",
+        "Faire revenir les lardons fumés dans la même cocotte jusqu’à ce qu’ils soient bien dorés. Les retirer et les réserver dans un petit bol au réfrigérateur ; ils seront réincorporés à la fin.",
+        "Ajouter une noix de beurre dans la cocotte en conservant les sucs. Ajouter les carottes, le céleri, les oignons et l’ail ; les laisser légèrement colorer. Ajouter le concentré de tomate et le faire revenir quelques instants avec les légumes.",
+        "Déglacer avec les 50 cl de vin rouge en décollant les sucs au fond de la cocotte. Ajouter le thym, le romarin et le laurier. Laisser réduire le vin rouge de deux bons tiers.",
+        "Ajouter environ 1,5 litre de bouillon de bœuf préparé avec trois cubes. Remettre les joues dans la cocotte. Si elles ne sont pas entièrement immergées, compléter avec de l’eau. Poivrer et saler seulement si nécessaire, en tenant compte du bouillon et du sel déjà ajouté. Porter à frémissement.",
+        "Préchauffer le four à 130 °C en chaleur tournante. Couvrir la cocotte et enfourner pour 7 heures à 130 °C, cocotte fermée.",
+        "Retirer délicatement les joues de la cocotte, les couper en morceaux adaptés au service et les réserver. Récupérer les plus beaux morceaux de carottes pour les servir avec la viande.",
+        "Filtrer le reste de la cocotte à la passoire à maille fine. Reverser le jus filtré dans la cocotte et le laisser réduire à feu doux, sans couvercle, jusqu’à obtenir une sauce concentrée qui nappe le dos d’une cuillère. Si nécessaire, diluer 1 cuillère à soupe de Maïzena dans un peu d’eau froide, l’incorporer à la sauce chaude et poursuivre à léger frémissement. Goûter et rectifier le sel et le poivre.",
+        "Réincorporer délicatement les morceaux de joues confites, les carottes réservées et les lardons dorés. Réchauffer doucement et servir bien chaud."
+      ],
+      "sections": {
+        "goal": {"title": "À préparer la veille", "body": "Le plat peut être entièrement préparé la veille puis réchauffé doucement à couvert le lendemain, jusqu’à ce qu’il soit bien chaud à cœur."},
+        "tip": {"title": "Sauce onctueuse", "body": "Filtrer le jus à la passoire fine, puis le réduire à découvert jusqu’à ce qu’il nappe la cuillère. La Maïzena reste facultative."},
+        "serving": {"title": "Accompagnements", "body": "Purée de pommes de terre maison.\nGnocchis.\nPâtes, notamment tagliatelles ou pappardelles."},
+        "storage": {"title": "Préparation à l’avance", "body": "Refroidir rapidement le plat, au besoin dans plusieurs récipients, puis le mettre au réfrigérateur dans les deux heures. Le lendemain, réchauffer doucement à couvert. Ajouter un peu d’eau si la sauce est trop épaisse."}
+      },
+      "nutrition": {
+        "title": "Repères nutritionnels",
+        "columns": ["8 personnes", "10 personnes"],
+        "rows": [
+          ["Viande crue par personne", "200 g", "160 g"],
+          ["Calories et macros", "À calculer", "À calculer"]
+        ]
+      },
+      "tagsDetailed": [
+        {"label": "Plat principal"},
+        {"label": "Grandes tablées"},
+        {"label": "À préparer la veille"}
+      ],
+      "codex": {
+        "identifiant": "joues_boeuf_confites_vin_rouge",
+        "statut": "recette_officielle",
+        "categories": ["plat_principal", "grandes_tablees"],
+        "filtre": "viande",
+        "rendement": "8_a_10_personnes",
+        "preparation": "1_heure",
+        "cuissonFour": "7_heures_130_degres_chaleur_tournante",
+        "finition": "environ_10_minutes",
+        "preparableLaVeille": true,
+        "macros": "a_calculer_hors_accompagnement"
+      },
+      "recipePdf": "assets/fiches-pdf/joues-boeuf-confites-vin-rouge.pdf"
     }
   ]
 }
