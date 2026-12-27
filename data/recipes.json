@@ -8793,6 +8793,85 @@
         "macros": "a_calculer_hors_accompagnement"
       },
       "recipePdf": "assets/fiches-pdf/joues-boeuf-confites-vin-rouge.pdf"
+    },
+    {
+      "id": "MOUSSE-CHOCOLAT-NOIR-70-FLEUR-DE-SEL",
+      "slug": "mousse-chocolat-noir-70-fleur-de-sel",
+      "title": "Mousse au chocolat noir",
+      "subtitle": "70 % à la fleur de sel",
+      "tileTitle": "Mousse au chocolat noir 70 % à la fleur de sel",
+      "description": "Une mousse intense, aérienne et fondante, délicatement relevée par la fleur de sel.",
+      "category": "Dessert • Grandes tablées",
+      "tags": ["Dessert", "Grandes tablées", "Végétarien", "Chocolat", "À préparer la veille"],
+      "webImage": "assets/photos-recettes/mousse-chocolat-noir-fleur-de-sel.png",
+      "imageAlt": "Visuel illustratif de mousse au chocolat noir à la fleur de sel dans des verrines",
+      "servingsLabel": "10 verrines d’environ 88 g",
+      "baseServings": 10,
+      "defaultServings": 10,
+      "calculatorServings": [4, 6, 8, 10],
+      "calculatorUnit": "verrine",
+      "calculatorNote": "Pour une quantité fractionnaire d’œuf, battre l’œuf supplémentaire et prélever la fraction indiquée.",
+      "prepTime": "≈ 20 min",
+      "cookTime": "Sans cuisson principale",
+      "restTime": "6 h minimum au frais",
+      "cookingMode": "Bain-marie pour fondre le chocolat",
+      "heroMeta": [
+        {"label": "Rendement", "value": "10 verrines", "icon": "assets/pictos/web/picto_portions_officiel.png"},
+        {"label": "Préparation", "value": "≈ 20 min", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"},
+        {"label": "Repos au frais", "value": "6 h min", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"},
+        {"label": "Par verrine", "value": "≈ 88 g", "icon": "assets/pictos/web/picto_portions_officiel.png"}
+      ],
+      "ingredients": [
+        {"quantity": 280, "unit": "g", "labelSingular": "de [[chocolat noir 70 %|product:Chocolat noir Dessert 70 %]]", "labelPlural": "de [[chocolat noir 70 %|product:Chocolat noir Dessert 70 %]]"},
+        {"quantity": 110, "unit": "g", "labelSingular": "de beurre doux", "labelPlural": "de beurre doux"},
+        {"quantity": 1.5, "unit": "g", "labelSingular": "de fleur de sel", "labelPlural": "de fleur de sel"},
+        {"quantity": 8, "unit": "", "labelSingular": "œuf", "labelPlural": "œufs"},
+        {"quantity": 90, "unit": "g", "labelSingular": "de sucre en poudre", "labelPlural": "de sucre en poudre"}
+      ],
+      "preparation": [
+        "Faire fondre doucement le chocolat noir et le beurre au bain-marie. Mélanger jusqu’à obtenir une préparation parfaitement lisse et homogène. Ajouter la fleur de sel et laisser tiédir.",
+        "Séparer les blancs des jaunes. Fouetter les jaunes avec la totalité du sucre jusqu’à ce que le mélange blanchisse et devienne mousseux. Incorporer progressivement le chocolat et le beurre fondus aux jaunes sucrés.",
+        "Monter les blancs en neige ferme, mais encore souple, sans ajouter de sucre.",
+        "Incorporer un tiers des blancs en neige à la préparation chocolatée pour la détendre. Incorporer délicatement les deux tiers restants à la maryse, en soulevant la préparation de bas en haut pour conserver un maximum d’air.",
+        "Répartir équitablement la mousse dans les verrines choisies, à raison d’environ 85 à 88 g par verrine selon les pertes dans le saladier.",
+        "Couvrir les verrines et les placer au réfrigérateur pendant au moins 6 heures, idéalement toute une nuit."
+      ],
+      "sections": {
+        "goal": {"title": "À préparer la veille", "body": "Préparer les verrines la veille et les laisser reposer toute une nuit au réfrigérateur."},
+        "tip": {"title": "Fonte douce", "body": "Faire fondre chocolat et beurre au bain-marie, puis laisser tiédir avant de les incorporer aux jaunes d’œufs sucrés."},
+        "serving": {"title": "Portion individuelle", "body": "Environ 85 à 88 g par verrine selon les pertes dans le saladier. Les valeurs nutritionnelles sont estimées pour 10 verrines."},
+        "storage": {"title": "Conservation", "body": "Utiliser des œufs très frais, conserver les verrines au réfrigérateur à 4 °C maximum et consommer dans les 24 heures suivant la préparation."}
+      },
+      "nutrition": {
+        "title": "Valeurs nutritionnelles estimées",
+        "columns": ["1 verrine (≈ 88 g)"],
+        "rows": [
+          ["Calories", "≈ 337 kcal"],
+          ["Protéines", "≈ 7 g"],
+          ["Glucides", "≈ 20 g"],
+          ["Lipides", "≈ 25 g"]
+        ],
+        "note": "Estimation pour 10 portions à partir de valeurs nutritionnelles moyennes des ingrédients."
+      },
+      "tagsDetailed": [
+        {"label": "Dessert"},
+        {"label": "Grandes tablées"},
+        {"label": "Végétarien", "showIcon": true, "icon": "assets/pictos/web/picto_vegetarien.png"},
+        {"label": "À préparer la veille"}
+      ],
+      "codex": {
+        "identifiant": "mousse_chocolat_noir_70_fleur_de_sel",
+        "statut": "recette_officielle",
+        "categories": ["dessert", "grandes_tablees"],
+        "filtre": "vegetarien",
+        "rendement": "10_verrines",
+        "poidsParVerrineEstime": "environ_88g",
+        "preparation": "environ_20_minutes",
+        "reposFrais": "6_heures_minimum",
+        "preparableLaVeille": true,
+        "macrosParVerrineEstimees": "337_kcal,7g_proteines,20g_glucides,25g_lipides"
+      },
+      "recipePdf": "assets/fiches-pdf/mousse-chocolat-noir-70-fleur-de-sel.pdf"
     }
   ]
 }
