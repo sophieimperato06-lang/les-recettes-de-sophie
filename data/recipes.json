@@ -8633,6 +8633,78 @@
         "macros100g": "138_kcal,3.5g_proteines,9.2g_glucides,9.6g_lipides,0.6g_fibres"
       },
       "recipePdf": "assets/fiches-pdf/sauce-marinade-asiatique.pdf"
+    },
+    {
+      "id": "PORRIDGE-CHOCO-BANANE-EXPRESS",
+      "slug": "porridge-choco-banane-express",
+      "title": "Porridge",
+      "subtitle": "choco-banane express",
+      "tileTitle": "Porridge choco-banane express",
+      "description": "Un porridge crémeux au chocolat, avec banane fondante et whey vanille ajoutée hors du feu.",
+      "category": "Petit-déjeuner",
+      "tags": ["Petit-déjeuner", "Rapide", "Végétarien", "Protéiné", "Porridge", "Chocolat", "Banane", "Casserole"],
+      "webImage": "assets/photos-recettes/porridge-choco-banane-express.png",
+      "imageAlt": "Visuel illustratif d’un porridge chocolat garni de rondelles de banane",
+      "servingsLabel": "1 bol",
+      "baseServings": 1,
+      "prepTime": "≈ 5 min",
+      "cookTime": "≈ 3 à 5 min",
+      "cookingMode": "Casserole, feu doux",
+      "difficulty": "Très facile",
+      "heroMeta": [
+        {"label": "Portion", "value": "1 bol", "icon": "assets/pictos/web/picto_portions_officiel.png"},
+        {"label": "Préparation", "value": "≈ 5 min", "icon": "assets/pictos/web/picto_temps_preparation_officiel.png"},
+        {"label": "Cuisson", "value": "≈ 3–5 min", "icon": "assets/pictos/web/picto_poele_officiel_recadre.png"},
+        {"label": "Niveau", "value": "Très facile", "icon": "assets/pictos/web/picto_difficulte_facile_officiel.png"}
+      ],
+      "ingredients": [
+        {"quantity": 40, "unit": "g", "labelSingular": "de [[flocons d’avoine|product:Flocons d'avoine bio]]", "labelPlural": "de [[flocons d’avoine|product:Flocons d'avoine bio]]"},
+        {"quantity": 130, "unit": "g", "labelSingular": "d’eau", "labelPlural": "d’eau"},
+        {"quantity": 25, "unit": "g", "labelSingular": "de [[chocolat noir 70 %|product:Chocolat noir Dessert 70 %]]", "labelPlural": "de [[chocolat noir 70 %|product:Chocolat noir Dessert 70 %]]"},
+        {"quantity": 1, "unit": "", "labelSingular": "banane", "labelPlural": "bananes"},
+        {"quantity": 20, "unit": "g", "labelSingular": "de [[whey isolate vanille|product:Whey Isolate Native]]", "labelPlural": "de [[whey isolate vanille|product:Whey Isolate Native]]"},
+        {"quantity": null, "text": "Vanille, selon le goût (facultatif)"}
+      ],
+      "preparation": [
+        "Mettre les flocons d’avoine, l’eau et le chocolat noir dans une casserole. Ajouter la vanille si souhaité.",
+        "Faire chauffer à feu doux en remuant, jusqu’à ce que le chocolat fonde et que le porridge commence à épaissir.",
+        "Écraser les trois quarts de la banane et les incorporer au porridge. Continuer à remuer jusqu’à obtenir une texture crémeuse.",
+        "Retirer la casserole du feu. Ajouter la whey isolate vanille et bien mélanger.",
+        "Verser dans un bol et servir avec le quart de banane restant coupé en rondelles."
+      ],
+      "sections": {
+        "goal": {"title": "Whey hors du feu", "body": "Incorporer la whey une fois la casserole retirée du feu, puis mélanger soigneusement pour obtenir une texture homogène."},
+        "tip": {"title": "Texture", "body": "Remuer pendant la cuisson et arrêter de chauffer lorsque le porridge est crémeux. Les temps de préparation et de cuisson sont indicatifs.", "icon": "assets/pictos/web/picto_astuce_officiel.png"},
+        "serving": {"title": "Service", "body": "Écraser 3/4 de la banane dans le porridge et couper le 1/4 restant en rondelles sur le bol, juste avant de servir."},
+        "day": {"title": "Repère nutritionnel", "body": "Valeurs estimées pour une banane moyenne de 120 g de chair, sans vanille ajoutée. La valeur réelle varie avec le poids de la banane et les produits utilisés."}
+      },
+      "nutrition": {
+        "title": "Valeurs nutritionnelles estimées",
+        "columns": ["1 bol"],
+        "rows": [
+          ["Calories", "≈ 481 kcal"],
+          ["Protéines", "≈ 27,9 g"],
+          ["Glucides", "≈ 56,1 g"],
+          ["Lipides", "≈ 14,7 g"]
+        ],
+        "note": "Banane estimée à 120 g de chair ; valeurs de la base nutrition pour l’avoine KoRo, le chocolat Nestlé Dessert 70 % et la Whey Isolate, et valeur Ciqual pour la banane. Vanille facultative non comptée."
+      },
+      "tagsDetailed": [
+        {"label": "Petit-déjeuner"},
+        {"label": "Rapide", "showIcon": true, "icon": "assets/pictos/web/picto_facile_rapide.png"},
+        {"label": "Végétarien", "showIcon": true, "icon": "assets/pictos/web/picto_vegetarien.png"},
+        {"label": "Protéiné"}
+      ],
+      "codex": {
+        "identifiant": "porridge_choco_banane_express",
+        "statut": "recette_officielle",
+        "categories": ["petit_dejeuner"],
+        "caracteristiques": ["rapide", "vegetarien", "proteine", "casserole"],
+        "portions": 1,
+        "bananePoidsChairEstime": "120g",
+        "macros1BolEstimees": "481_kcal,27.9g_proteines,56.1g_glucides,14.7g_lipides"
+      },
+      "recipePdf": "assets/fiches-pdf/porridge-choco-banane-express.pdf"
     }
   ]
 }
